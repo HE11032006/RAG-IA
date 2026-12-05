@@ -1,0 +1,12 @@
+# Repertoires de configuration des agents IA
+.agents/
+.claude/
+
+# Document du projet RAG
+PROJET_RAG_PDF_OFFLINE (1).md
+
+# Fichier de verrouillage des skills
+skills-lock.json
+
+# Notes d'architecture privees (entre l'utilisateur et l'IA)
+docs/adr/
